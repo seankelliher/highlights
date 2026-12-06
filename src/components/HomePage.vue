@@ -29,14 +29,14 @@ document.querySelector("meta[name='description']").setAttribute("content", "I'm 
         <div class="home-grid">
             <div class="home-grid-intro">
                 <hgroup>
-                    <h2>UI/UX Side Projects</h2>
-                    <p>{{ greeting }}. I drew these interfaces on paper, then formalized the ideas into wireframes, selected typography, and planned their color schemes, before building with a JavaScript framework. Some projects utilize open source APIs.</p>
+                    <h2>Graphics</h2>
+                    <p>Interactive displays, maps, and data visualizations</p>
                 </hgroup>
             </div>
 
             <div class="home-grid-notice">
                 <div class="home-grid-notice-card">
-                    <span class="notice">"NYC Shootings" is back. I made changes to accommodate changes by Open Data NYC and Mapbox.</span>
+                    <span class="notice">{{ greeting }}. There are many hours on these pages. Your visit is appreciated.</span>
                 </div>
             </div>
 
